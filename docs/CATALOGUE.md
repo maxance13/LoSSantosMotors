@@ -6,13 +6,25 @@
 | --- | ---: | ---: |
 | GTA V, données DurtyFree et aperçus FiveM | 546 | 4 |
 | SpiritsCreations | 0 | 71 |
+| Vanillaworks Extended 2.5 | 0 | 181 |
+| IVPack 1.0.280 | 0 | 24 |
 
-Les 546 fiches visibles représentent 486 voitures, 51 motos et 9 vélos. Les 621 codes distincts ne valent pas validation sur une instance FiveM. L'objectif de 1 000 modèles nécessite d'autres packs autorisés et un contrôle sur le serveur cible. Les quatre codes sans visuel sont arbitergt, astron2, cyclone2 et s95. Les prix, quantités, remises et raretés sont des propositions RP. Les notes sur 100 normalisent MaxSpeed, Acceleration, MaxBraking et MaxTraction avec les références 58, 0,39, 1,35 et 3, plafonnées à 100. Les classes combinent vitesse et accélération. Le script distingue les transmissions par DriveBiasFront. Les catégories et options demandent une vérification par modèle.
+Les 546 fiches visibles représentent 486 voitures, 51 motos et 9 vélos. Les 826 codes distincts ne valent pas validation sur une instance FiveM. L'objectif de 1 000 modèles nécessite d'autres packs autorisés et un contrôle sur le serveur cible. Les quatre codes sans visuel sont arbitergt, astron2, cyclone2 et s95. Les prix, quantités, remises et raretés sont des propositions RP. Les notes sur 100 normalisent MaxSpeed, Acceleration, MaxBraking et MaxTraction avec les références 58, 0,39, 1,35 et 3, plafonnées à 100. Les classes combinent vitesse et accélération. Le script distingue les transmissions par DriveBiasFront. Les catégories et options demandent une vérification par modèle.
 
 - [DurtyFree](https://github.com/DurtyFree/gta-v-data-dumps) fournit les caractéristiques et les noms via vehicles.json et vehicleHandlings.json.
 - [FiveM Vehicle Models](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) fournit les aperçus de consultation. Le dossier local public/img sert de cache. N'intégrer aux livraisons publiques que des médias avec droits confirmés.
 - [SpiritsCreations](https://github.com/SpiritsCreations/FiveM-Lore-Friendly-Pack) fournit un index de noms, auteurs et liens. Aucun véhicule moddé, modèle 3D, script ou pack de ce dépôt n'est redistribué. Les conditions du pack restreignent notamment la redistribution et la monétisation. Chaque auteur peut ajouter des conditions.
 - Les quatre illustrations de la page d'accueil ont été générées pour cette version. Les licences des polices et des bibliothèques visuelles figurent dans docs/licences.
+
+## Packs moddés
+
+La rubrique publique `/packs` répertorie les noms, codes, crédits et sources des 276 modèles moddés sélectionnés dans les fichiers de référence. Elle ne lit aucune note privée de gestion. Les fiches commerciales restent en brouillon. Une fois la publication validée, le lien du modèle mène au showroom.
+
+- [Vanillaworks Extended](https://www.gta5-mods.com/vehicles/vanillaworks-extended-pack-add-on-oiv-tuning-liveries-vanillaworks-and-other-modders) fournit les codes et crédits par véhicule dans son [inventaire](https://docs.google.com/spreadsheets/d/1nsKD_oBc1Wsmkdye934Y7DRX4lrB16xZ/edit#gid=765355134). Les préfixes vwe_, vweo_ et vwes_ distinguent les modules. Les remplacements sont exclus. Créditer les auteurs et obtenir leur accord pour FiveM sauf autorisation déjà publiée.
+- [IVPack](https://www.gta5-mods.com/vehicles/ivpack-gtaiv-vehicles-in-gtav) fournit les codes et les crédits collectifs. Confirmer l’auteur de chaque modèle, les droits et sa version sur le serveur avant validation.
+- Le serveur ajoute les entrées absentes de `data/packs.json` au démarrage, sans écraser les fiches existantes. Les collisions de code et de hash sont ignorées. L’import ne contient aucun fichier du jeu et n’installe aucune ressource FiveM.
+
+Dans **Gestion → Inventaire**, filtrer par pack. Vérifier le modèle dans la ressource installée, le type, les réglages, les crédits et les droits. Ajouter un visuel autorisé, le prix RP et le stock avant de valider la fiche. Pour retirer une référence de l’annuaire public, modifier également le fichier de référence correspondant.
 
 ## Mise à jour
 

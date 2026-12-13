@@ -1,20 +1,9 @@
 import { parse } from "csv-parse/sync";
 import { XMLParser, XMLValidator } from "fast-xml-parser";
 import { unzipSync } from "fflate";
-import { check, vehicle, type V } from "./domain.ts";
+import { check, joaat, vehicle, type V } from "./domain.ts";
 import { one, rows, audit } from "./db.ts";
 import type { Transaction } from "./storage.ts";
-export function joaat(s: string) {
-  let h = 0;
-  for (const c of s) {
-    h += c.charCodeAt(0);
-    h += h << 10;
-    h ^= h >>> 6;
-  }
-  h += h << 3;
-  h ^= h >>> 11;
-  return (h + (h << 15)) >>> 0;
-}
 function extract(name: string, b: Uint8Array): any[] {
   const text = new TextDecoder("utf-8", { fatal: true })
     .decode(b)

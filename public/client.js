@@ -615,4 +615,4 @@ on("#rdv", "submit", async (e) => {
   await api("appointments", obj);
   location.reload();
 });
-if (path === "/admin") import("/admin.js").then((m) => m.setup(api, toast));
+if (path === "/admin") import("/admin.js?v=2").then((m) => m.setup(api, toast));

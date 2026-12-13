@@ -1,4 +1,5 @@
 import { connect, type Transaction } from "./storage.ts";
+import { seedPacks, initialCatalogue } from "./packs.ts";
 import fs from "node:fs";
 import { randomBytes, createHash, scrypt, timingSafeEqual } from "node:crypto";
 import { vehicle, check, featured, type V } from "./domain.ts";
@@ -16,14 +17,12 @@ export const one = async (
   params: unknown[] = [],
 ) => (await rows(t, sql, params))[0];
 if (!(await one(db, "select 1 from vehicles limit 1"))) {
-  const data = vehicle
-    .array()
-    .parse(JSON.parse(fs.readFileSync("data/catalogue.json", "utf8")));
   await db.query(
     "insert into vehicles select j->>'id', j from jsonb_array_elements($1::jsonb) j on conflict(id) do nothing",
-    [JSON.stringify(data)],
+    [JSON.stringify(initialCatalogue)],
   );
 }
+await db.transaction(seedPacks);
 export type User = { id: string; rp: string; login: string; role: string };
 export async function tx<T>(
   user: User | undefined,

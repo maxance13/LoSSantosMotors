@@ -15,6 +15,7 @@ import {
   fields,
   roles,
   role,
+  joaat,
   search,
   selection,
   id,
@@ -42,7 +43,7 @@ import {
   type User,
 } from "./db.ts";
 import { reserve, advance } from "./sales.ts";
-import { ingest, joaat } from "./import.ts";
+import { ingest } from "./import.ts";
 import { render, results, assets } from "./views.ts";
 const app = express(),
   port = Number(process.env.PORT || 3000);
@@ -178,6 +179,7 @@ const paths = () => [
   "/offers",
   "/new",
   "/collections",
+  "/packs",
   ...new Set(list.map((v) => "/brands/" + slug(v.brand))),
   ...list.map((v) => "/showroom/" + v.id),
 ];

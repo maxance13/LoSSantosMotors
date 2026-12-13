@@ -1,0 +1,1635 @@
+[
+  {
+    "pack": "Vanillaworks Extended",
+    "version": "2.5",
+    "source": "https://www.gta5-mods.com/vehicles/vanillaworks-extended-pack-add-on-oiv-tuning-liveries-vanillaworks-and-other-modders",
+    "license": "À vérifier · Crédit obligatoire. Autorisation individuelle de chaque créateur requise pour FiveM sauf accord déjà publié.",
+    "vehicles": [
+      {
+        "id": "vwe_cavalcade1",
+        "brand": "Albany",
+        "name": "Cavalcade EXT",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "glennconnell"
+      },
+      {
+        "id": "vwe_esperanto1",
+        "brand": "Albany",
+        "name": "Esperanto",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "le_shark, 11john11, Hullian111, IlayArye, Yannerins, Weeby"
+      },
+      {
+        "id": "vwe_stretch1",
+        "brand": "Albany",
+        "name": "Stretch",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "glennoconnell"
+      },
+      {
+        "id": "vwe_elegy1",
+        "brand": "Annis",
+        "name": "Elegy RH5",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "KermanRB12, Boywond, Artistraaw, FilipJDM, Carrythxd, Manhunt_BTMC, Xepy, Voit Turyv, 11john11"
+      },
+      {
+        "id": "vwe_hellion1",
+        "brand": "Annis",
+        "name": "Hellion XL",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT, Miguel Araujo, FatherMcKenzie"
+      },
+      {
+        "id": "vwe_majimagt1",
+        "brand": "Annis",
+        "name": "Majima GT",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team, Turn 10/Playground Games, Eddlm"
+      },
+      {
+        "id": "vwe_s2301",
+        "brand": "Annis",
+        "name": "S-230",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team, Emerald, AbsolutelyHalal, LamboFreak, TheSecretPower, GogoDG"
+      },
+      {
+        "id": "vwe_savestra1",
+        "brand": "Annis",
+        "name": "Savestra RE",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team, IGnoTon, Bennyboy, GogoDG, Artistraaw"
+      },
+      {
+        "id": "vwe_zr1501",
+        "brand": "Annis",
+        "name": "ZR-150",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team, Emerald, IGnoTon"
+      },
+      {
+        "id": "vwe_zr3801",
+        "brand": "Annis",
+        "name": "ZR-380",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team, MGgames100, TheF3nt0n, jammo2k5, AbsolutelyHalal, IGnoTon, GogoDG, TheSecretPower, Zio Ark"
+      },
+      {
+        "id": "vwe_club1",
+        "brand": "BF",
+        "name": "Club GTR",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team, MGgames100, 11john11"
+      },
+      {
+        "id": "vwe_admiral1",
+        "brand": "Benefactor",
+        "name": "Admiral Classic",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, Vanillaworks Team"
+      },
+      {
+        "id": "vwe_glendale1",
+        "brand": "Benefactor",
+        "name": "Glendale Coupe",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322"
+      },
+      {
+        "id": "vwe_schwartzer1",
+        "brand": "Benefactor",
+        "name": "Schwartzer Classic",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team"
+      },
+      {
+        "id": "vwe_schwartzer2",
+        "brand": "Benefactor",
+        "name": "Schwartzer Classic STR",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team"
+      },
+      {
+        "id": "vwe_spritzer1",
+        "brand": "Benefactor",
+        "name": "Spritzer STR",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team, OtherSideGuy, Cranlet, NightinGery, iambennyboy, Boywond"
+      },
+      {
+        "id": "vwe_streiter1",
+        "brand": "Benefactor",
+        "name": "Streiter Wagon",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "fummy, TG_Stig, Vans123, Boywond"
+      },
+      {
+        "id": "vwe_limo1",
+        "brand": "Benefactor",
+        "name": "Stretch E",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Monkeypolice188, Boywond, Eddlm"
+      },
+      {
+        "id": "vwe_surano1",
+        "brand": "Benefactor",
+        "name": "Surano GT",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team"
+      },
+      {
+        "id": "vwe_banshee1",
+        "brand": "Bravado",
+        "name": "Banshee Phase One",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team, Deadman23, Johnny362000, AlexanderLB"
+      },
+      {
+        "id": "vwe_buffalo2",
+        "brand": "Bravado",
+        "name": "Buffalo A/C",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "bravo_one-charlie, Jacobmaate, Skitty, 11john11, Nacho, PeroxideMP5, Crsby, Bozza, Dipierro, IlayArye, ActuallyToxic, AlexanderLB, Alyxandra Vance"
+      },
+      {
+        "id": "vwe_buffalo6",
+        "brand": "Bravado",
+        "name": "Buffalo A/C Special Edition",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "bravo_one-charlie, Jacobmaate, Skitty, 11john11, Nacho, PeroxideMP5, Crsby, Bozza, Dipierro, IlayArye, ActuallyToxic, AlexanderLB, Alyxandra Vance"
+      },
+      {
+        "id": "vwe_feroci1",
+        "brand": "Bravado",
+        "name": "Feroci Custom",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Muzazi, CP"
+      },
+      {
+        "id": "vwe_dloader1",
+        "brand": "Bravado",
+        "name": "Mastodon",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Monkeypolice188, AlexanderLB, ReNNie, TheSecretPower"
+      },
+      {
+        "id": "vwe_ratloader1",
+        "brand": "Bravado",
+        "name": "Rat-Loader",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02"
+      },
+      {
+        "id": "vwe_recursion1",
+        "brand": "Bravado",
+        "name": "Recursion",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, Direct_UA, GCT"
+      },
+      {
+        "id": "vwe_rumpo1",
+        "brand": "Bravado",
+        "name": "Rumpo Escape",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "TheF3nt0n, Lt. Caine, AlexanderLB, IlayArye, NickolasRUS27, RileyBlue, ReNNie"
+      },
+      {
+        "id": "vwe_youga1",
+        "brand": "Bravado",
+        "name": "Youga Turbo",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Jammo2k5, Bladechildx, Johnny362000"
+      },
+      {
+        "id": "vwe_pony1",
+        "brand": "Brute",
+        "name": "Pony Classic",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "glennoconnell, le_shark"
+      },
+      {
+        "id": "vwe_mesa2",
+        "brand": "Canis",
+        "name": "Mesa Renegade",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Jay Ricardo"
+      },
+      {
+        "id": "vwe_seminole1",
+        "brand": "Canis",
+        "name": "Seminole Sport",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Voit Turyv, Da7K, DynamoHotRun, NefariousBonne, 11john11, Yard1, Lt.Caine, Boywond"
+      },
+      {
+        "id": "vwe_dingo1",
+        "brand": "Cheval",
+        "name": "Dingo",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322, Carrythxd, Boywond"
+      },
+      {
+        "id": "vwe_dingo2",
+        "brand": "Cheval",
+        "name": "Dingo SS",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322, Carrythxd, Boywond"
+      },
+      {
+        "id": "vwe_fugitive1",
+        "brand": "Cheval",
+        "name": "Fugitive SS",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322, MGgames100, Boywond"
+      },
+      {
+        "id": "vwe_picador2",
+        "brand": "Cheval",
+        "name": "Picador EXR",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, Vanillaworks Team"
+      },
+      {
+        "id": "vwe_picador1",
+        "brand": "Cheval",
+        "name": "Picador Loco",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team"
+      },
+      {
+        "id": "vwe_surge1",
+        "brand": "Cheval",
+        "name": "Surge Arrester",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "TheF3nt0n, bravo_1_charlie"
+      },
+      {
+        "id": "vwe_550ss",
+        "brand": "Declasse",
+        "name": "550SS",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT"
+      },
+      {
+        "id": "vwe_alamo1",
+        "brand": "Declasse",
+        "name": "Alamo",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "tall70"
+      },
+      {
+        "id": "vwe_alamo3",
+        "brand": "Declasse",
+        "name": "Alamo Retro",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "w/, GCT, Dani02, 11john11, Boywond, SnH Firefighter, Eddlm"
+      },
+      {
+        "id": "vwe_brigham1",
+        "brand": "Declasse",
+        "name": "Brigham",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT"
+      },
+      {
+        "id": "vwe_granger4",
+        "brand": "Declasse",
+        "name": "Granger 1500LX",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "TheF3nt0n, GCT, Dani02, Weeby, Eddlm, 11john11, Miguel Araujo"
+      },
+      {
+        "id": "vwe_granger2",
+        "brand": "Declasse",
+        "name": "Granger Retro",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT"
+      },
+      {
+        "id": "vwe_granger3",
+        "brand": "Declasse",
+        "name": "Granger Retro Limited",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT"
+      },
+      {
+        "id": "vwe_merit1",
+        "brand": "Declasse",
+        "name": "Merit Classic",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT, carface80"
+      },
+      {
+        "id": "vwe_rancher2",
+        "brand": "Declasse",
+        "name": "Rancher Pickup",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT"
+      },
+      {
+        "id": "vwe_rancher3",
+        "brand": "Declasse",
+        "name": "Rancher SUV",
+        "category": "SUV",
+        "type": "cars",
+        "creator": "Bob322, eljamon88, ThunderSmacker, JoeVK"
+      },
+      {
+        "id": "vwe_rancher1",
+        "brand": "Declasse",
+        "name": "Rancher Stepside",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT"
+      },
+      {
+        "id": "vwe_rancherxl1",
+        "brand": "Declasse",
+        "name": "Rancher XL SUV",
+        "category": "SUV",
+        "type": "cars",
+        "creator": "Bob322, eljamon88, ThunderSmacker, JoeVK"
+      },
+      {
+        "id": "vwe_tampa1",
+        "brand": "Declasse",
+        "name": "Tampa Restomod",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "LamboFreak, Vanillaworks Team"
+      },
+      {
+        "id": "vwe_tulip1",
+        "brand": "Declasse",
+        "name": "Tulip SS",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322, Carrythxd, 13Stewartc, bladechildx"
+      },
+      {
+        "id": "vwe_vigero1",
+        "brand": "Declasse",
+        "name": "Vigero Rumbler",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Voit Turyv, Da7K, Johnny362000, Artistraaw, Boywond, Ambient, Dynamo, JoonasPRKL, The Shotty, TheSecretPower"
+      },
+      {
+        "id": "vwe_yosemitexl2",
+        "brand": "Declasse",
+        "name": "Yosemite Dually",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322, eljamon88, ThunderSmacker, JoeVK"
+      },
+      {
+        "id": "vwe_yosemite1",
+        "brand": "Declasse",
+        "name": "Yosemite Retro",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322, Carrythxd, Dynamo"
+      },
+      {
+        "id": "vwe_yosemite4",
+        "brand": "Declasse",
+        "name": "Yosemite SUV",
+        "category": "SUV",
+        "type": "cars",
+        "creator": "Bob322, eljamon88, ThunderSmacker, JoeVK"
+      },
+      {
+        "id": "vwe_yosemite3",
+        "brand": "Declasse",
+        "name": "Yosemite SWB",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, ThunderSmacker"
+      },
+      {
+        "id": "vwe_yosemitexl1",
+        "brand": "Declasse",
+        "name": "Yosemite XL SUV",
+        "category": "SUV",
+        "type": "cars",
+        "creator": "Bob322, eljamon88, ThunderSmacker, JoeVK"
+      },
+      {
+        "id": "vwe_vesper1",
+        "brand": "Dewbauchee",
+        "name": "Vesper",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "IlayArye, MGgames100, TheF3nt0n, NightinGery, LamboFreak, Emerald Green, Deadman23, IGnoTon, 13stewartc, AlexanderLB, Boywond"
+      },
+      {
+        "id": "vwe_kuroi1",
+        "brand": "Dinka",
+        "name": "Kuroi",
+        "category": "Moto",
+        "type": "motorcycles",
+        "creator": "Details_, Jerkov, le_shark"
+      },
+      {
+        "id": "vwe_ventoso1",
+        "brand": "Dinka",
+        "name": "Ventoso",
+        "category": "Moto",
+        "type": "motorcycles",
+        "creator": "Vanillaworks Team, Teukka, Daerius, Cataleast"
+      },
+      {
+        "id": "vwe_landroamer1",
+        "brand": "Dundreary",
+        "name": "Landroamer",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "IlayArye, tall70, Eddlm, Monkeypolice188, TheF3nt0n, GhostiRiderPT, Deadman23, Lt.Caine, AlexanderLB, Nachtfliege"
+      },
+      {
+        "id": "vwe_regina1",
+        "brand": "Dundreary",
+        "name": "Regina Sedan",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322, 11john11, IVPack Team"
+      },
+      {
+        "id": "vwe_turismo1",
+        "brand": "Grotti",
+        "name": "Turismo",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team, CP"
+      },
+      {
+        "id": "vwe_vertice1",
+        "brand": "Hijak",
+        "name": "Vertice",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team, bladeachildx, NightinGery, Smukkeunger, Tom Salmon"
+      },
+      {
+        "id": "vwe_deluxo1",
+        "brand": "Imponte",
+        "name": "Deluxo Retro",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322, Boywond, Carrythxd"
+      },
+      {
+        "id": "vwe_dukes1",
+        "brand": "Imponte",
+        "name": "Dukes Daytona",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, JoeVK, Boywond"
+      },
+      {
+        "id": "vwe_dukes2",
+        "brand": "Imponte",
+        "name": "Hotring Dukes",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, Da7K, daerius, NightinGery, Teukka, Bytx"
+      },
+      {
+        "id": "vwe_ruiner2",
+        "brand": "Imponte",
+        "name": "Ruiner Classic Vice",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Algonquin Hood"
+      },
+      {
+        "id": "vwe_coquette3",
+        "brand": "Invetero",
+        "name": "Coquette Phobos",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "WildBrick142, Hangar 13, Cranlet, GogoDG, TheSecretPower"
+      },
+      {
+        "id": "vwe_kuruma1",
+        "brand": "Karin",
+        "name": "Kuruma Widebody",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "NorthwindJME, TG_Stig"
+      },
+      {
+        "id": "vwe_raider1",
+        "brand": "Karin",
+        "name": "Raider",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, ThunderSmacker, GCT"
+      },
+      {
+        "id": "vwe_rebel1",
+        "brand": "Karin",
+        "name": "Rebel 4x4",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, ThunderSmacker"
+      },
+      {
+        "id": "vwe_rebel2",
+        "brand": "Karin",
+        "name": "Rebel Sport",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, ThunderSmacker, GCT"
+      },
+      {
+        "id": "vwe_rebel3",
+        "brand": "Karin",
+        "name": "Rebel Sport 2WD",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, ThunderSmacker, GCT"
+      },
+      {
+        "id": "vwe_sigma2",
+        "brand": "Karin",
+        "name": "Sigma-Two",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team"
+      },
+      {
+        "id": "vwe_sultan2",
+        "brand": "Karin",
+        "name": "Sultan Wagon",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322, Da7K, LamboFreak"
+      },
+      {
+        "id": "vwe_sultanrs2",
+        "brand": "Karin",
+        "name": "Sultan RS CT",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322, cromchen"
+      },
+      {
+        "id": "vwe_sultanrs1",
+        "brand": "Karin",
+        "name": "Sultan RS Sedan",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322"
+      },
+      {
+        "id": "vwe_sultanrs3",
+        "brand": "Karin",
+        "name": "Sultan RS Ute",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322"
+      },
+      {
+        "id": "vwe_glendale2",
+        "brand": "Krieger Specials",
+        "name": "Glendale",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team"
+      },
+      {
+        "id": "vwe_zion2",
+        "brand": "Krieger Specials",
+        "name": "Zion Classic",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team"
+      },
+      {
+        "id": "vwe_templar1",
+        "brand": "LCC",
+        "name": "Templar",
+        "category": "Moto",
+        "type": "motorcycles",
+        "creator": "details_, (Ambient)"
+      },
+      {
+        "id": "vwe_verin1",
+        "brand": "LCC",
+        "name": "Verin",
+        "category": "Moto",
+        "type": "motorcycles",
+        "creator": "details_"
+      },
+      {
+        "id": "vwe_vincent1",
+        "brand": "Maibatsu",
+        "name": "Vincent Sport",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Muzazi, CP, .Del, Images"
+      },
+      {
+        "id": "vwe_patriot2",
+        "brand": "Mammoth",
+        "name": "Patriot Classic",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "TheF3nt0n, OnePiece, ThunderSmacker, Dani02, Eddlm, Miguel Araujo"
+      },
+      {
+        "id": "vwe_kenshin1",
+        "brand": "Nagasaki",
+        "name": "Kenshin",
+        "category": "Moto",
+        "type": "motorcycles",
+        "creator": "MGgames100"
+      },
+      {
+        "id": "vwe_tailgater2",
+        "brand": "Obey",
+        "name": "Tailgater Sport",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "glennconnell"
+      },
+      {
+        "id": "vwe_tailgater3",
+        "brand": "Obey",
+        "name": "Tailgater V6 Sport",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Algonquin Hood"
+      },
+      {
+        "id": "vwe_elena1",
+        "brand": "Ocelot",
+        "name": "Elena",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "jammo2k5, Tom Salmon, Johnny362000"
+      },
+      {
+        "id": "vwe_euphoria1",
+        "brand": "Ocelot",
+        "name": "Euphoria",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team, NightinGery, Cranlet, Smukkeunger, iambennyboy, Teurastaja"
+      },
+      {
+        "id": "vwe_infernus2",
+        "brand": "Pegassi",
+        "name": "Infernus SE Classic",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Voit Turyv, Ubisoft Montreal, deadman23, MGgames100, AlexanderLB, Boywond, TheSecretPower, LamboFreak"
+      },
+      {
+        "id": "vwe_comet1",
+        "brand": "Pfister",
+        "name": "Comet Retro",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, ThunderSmacker"
+      },
+      {
+        "id": "vwe_meteor1",
+        "brand": "Pfister",
+        "name": "Meteor",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team"
+      },
+      {
+        "id": "vwe_tyrus1",
+        "brand": "Progen",
+        "name": "Tyrus S",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "MGgames100, Bob322, IGnoTon, Carrythxd"
+      },
+      {
+        "id": "vwe_greenwood1",
+        "brand": "Schyster",
+        "name": "Greenwood",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT"
+      },
+      {
+        "id": "vwe_sentinel1",
+        "brand": "Übermacht",
+        "name": "Sentinel SG4",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team, CP, LamboFreak, bladechildx"
+      },
+      {
+        "id": "vwe_seraph1",
+        "brand": "Übermacht",
+        "name": "Seraph",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT, ThunderSmacker"
+      },
+      {
+        "id": "vwe_bobcat2",
+        "brand": "Vapid",
+        "name": "Bobcat",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322"
+      },
+      {
+        "id": "vwe_bobcat1",
+        "brand": "Vapid",
+        "name": "Bobcat Dually",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322, TheF3nt0n"
+      },
+      {
+        "id": "vwe_bobcat3",
+        "brand": "Vapid",
+        "name": "Bobcat Hellraiser",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Algonquin Hood"
+      },
+      {
+        "id": "vwe_bobcatxl2",
+        "brand": "Vapid",
+        "name": "Bobcat XL Crew Cab",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322, TheF3nt0n"
+      },
+      {
+        "id": "vwe_bobcatxl3",
+        "brand": "Vapid",
+        "name": "Bobcat XL Crew Cab Dually",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322, TheF3nt0n"
+      },
+      {
+        "id": "vwe_bobcatxl1",
+        "brand": "Vapid",
+        "name": "Bobcat XL Dually",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322, TheF3nt0n"
+      },
+      {
+        "id": "vwe_contender1",
+        "brand": "Vapid",
+        "name": "Contender Classic",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "WildBrick142"
+      },
+      {
+        "id": "vwe_contender2",
+        "brand": "Vapid",
+        "name": "Contender Classic Beater",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "WildBrick142"
+      },
+      {
+        "id": "vwe_contender3",
+        "brand": "Vapid",
+        "name": "Contender Off-Road",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "tall70"
+      },
+      {
+        "id": "vwe_coyote1",
+        "brand": "Vapid",
+        "name": "Coyote",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, ThunderSmacker, Faran, TheSecretPower"
+      },
+      {
+        "id": "vwe_coyote2",
+        "brand": "Vapid",
+        "name": "Coyote Off-Road",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, ThunderSmacker"
+      },
+      {
+        "id": "vwe_dominator1",
+        "brand": "Vapid",
+        "name": "Dominator Classic",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team, Hangar 13"
+      },
+      {
+        "id": "vwe_executioner1",
+        "brand": "Vapid",
+        "name": "Executioner",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Carrythxd, ThunderSmacker, GCT, TheF3nt0n, Dani02, Monkeypolice188"
+      },
+      {
+        "id": "vwe_executioner2",
+        "brand": "Vapid",
+        "name": "Executioner Classic",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT"
+      },
+      {
+        "id": "vwe_executioner3",
+        "brand": "Vapid",
+        "name": "Executioner Retro",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT"
+      },
+      {
+        "id": "vwe_razor1",
+        "brand": "Vapid",
+        "name": "Razor",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT, ThunderSmacker"
+      },
+      {
+        "id": "vwe_riata1",
+        "brand": "Vapid",
+        "name": "Riata Classic",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT"
+      },
+      {
+        "id": "vwe_riata2",
+        "brand": "Vapid",
+        "name": "Riata Retro",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT"
+      },
+      {
+        "id": "vwe_sadler2",
+        "brand": "Vapid",
+        "name": "Sadler Retro",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT"
+      },
+      {
+        "id": "vwe_sadler4",
+        "brand": "Vapid",
+        "name": "Sadler Retro Crew Cab",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322, Dani02, GCT, Carrythxd"
+      },
+      {
+        "id": "vwe_sadler3",
+        "brand": "Vapid",
+        "name": "Sadler Retro LWB",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT"
+      },
+      {
+        "id": "vwe_utillitruck3",
+        "brand": "Vapid",
+        "name": "Sadler Retro Utility",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT"
+      },
+      {
+        "id": "vwe_sadler5",
+        "brand": "Vapid",
+        "name": "Sadler Sport Retro",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02; GCT"
+      },
+      {
+        "id": "vwe_sadler7",
+        "brand": "Vapid",
+        "name": "Sadler Sport Retro Crew Cab",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02; GCT"
+      },
+      {
+        "id": "vwe_sadler6",
+        "brand": "Vapid",
+        "name": "Sadler Sport Retro LWB",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02; GCT"
+      },
+      {
+        "id": "vwe_sandking1",
+        "brand": "Vapid",
+        "name": "Sandking",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT"
+      },
+      {
+        "id": "vwe_scout1",
+        "brand": "Vapid",
+        "name": "Scout",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02, GCT, FatherMcKenzie"
+      },
+      {
+        "id": "vwe_slamvan1",
+        "brand": "Vapid",
+        "name": "Slamvan Classic",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Dani02"
+      },
+      {
+        "id": "vwe_speedo2",
+        "brand": "Vapid",
+        "name": "Speedo Express",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "TheF3nt0n, TG_Stig, Dani02, AlexanderLB, Cranlet"
+      },
+      {
+        "id": "vwe_torrence1",
+        "brand": "Vapid",
+        "name": "Torrence",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vx5 Voltage, GCT, Dani02, Eddlm"
+      },
+      {
+        "id": "vwe_uranus1",
+        "brand": "Vapid",
+        "name": "Uranus",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Voit Turyv, CP, 11john11, Lundy, Solo, Shmurda, MGgames100, Johnny362000, NefariousBonne, Yard1, Boywond"
+      },
+      {
+        "id": "vwe_nebula1",
+        "brand": "Vulcar",
+        "name": "Nebula",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Monkeypolice188, TheSecretPower"
+      },
+      {
+        "id": "vwe_nebula2",
+        "brand": "Vulcar",
+        "name": "Nebula Wagon",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team, Teukka, Will Have Had, Smukkeunger, Daerius, Ambient"
+      },
+      {
+        "id": "vwe_warrener1",
+        "brand": "Vulcar",
+        "name": "Warrener Coupe",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322"
+      },
+      {
+        "id": "vwe_issi1",
+        "brand": "Weeny",
+        "name": "Issi Hardtop",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Vanillaworks Team"
+      },
+      {
+        "id": "vwe_golem1",
+        "brand": "Western",
+        "name": "Golem",
+        "category": "Moto",
+        "type": "motorcycles",
+        "creator": "MGgames100, Carrythxd"
+      },
+      {
+        "id": "vwe_slasher1",
+        "brand": "Western",
+        "name": "Slasher",
+        "category": "Moto",
+        "type": "motorcycles",
+        "creator": "MGgames100 , Carrythxd"
+      },
+      {
+        "id": "vwe_slave1",
+        "brand": "Western",
+        "name": "Slave",
+        "category": "Moto",
+        "type": "motorcycles",
+        "creator": "details_"
+      },
+      {
+        "id": "vwe_spirit1",
+        "brand": "Western",
+        "name": "Spirit Chopper",
+        "category": "Moto",
+        "type": "motorcycles",
+        "creator": "riotviosion, Carrythxd"
+      },
+      {
+        "id": "vwe_wintergreen1",
+        "brand": "Western",
+        "name": "WinterGreen",
+        "category": "Moto",
+        "type": "motorcycles",
+        "creator": "w/, Monkeypolice188"
+      },
+      {
+        "id": "vwe_hades1",
+        "brand": "Zirconium",
+        "name": "Hades",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "MGgames100, Carrythxd"
+      },
+      {
+        "id": "vwe_stratum1",
+        "brand": "Zirconium",
+        "name": "Stratum Coupe",
+        "category": "Automobile",
+        "type": "cars",
+        "creator": "Bob322, Da7K, IVPack Team"
+      },
+      {
+        "id": "vweo_elegy2",
+        "brand": "Annis",
+        "name": "Elegy RH5 Drift Missile",
+        "category": "Drift",
+        "type": "cars",
+        "creator": "Bob322, KermanRB12, Carrythxd, Boywond, OtherSideGuy, Dynamo, Artistraaw"
+      },
+      {
+        "id": "vweo_elegy1",
+        "brand": "Annis",
+        "name": "Elegy Retro Custom Drift Missile",
+        "category": "Drift",
+        "type": "cars",
+        "creator": "Bob322"
+      },
+      {
+        "id": "vweo_hizoku1",
+        "brand": "Annis",
+        "name": "Hizoku",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team"
+      },
+      {
+        "id": "vweo_hizoku2",
+        "brand": "Annis",
+        "name": "Hizoku Custom",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team"
+      },
+      {
+        "id": "vweo_majimalm1",
+        "brand": "Annis",
+        "name": "Majima LM",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team, .Del, TheSecretPower, Cranlet, K1LLFANTASY, Lil Daerius, OtherSideGuy, Will Have Had, Smukkeunger, NightinGery, Emerald Green"
+      },
+      {
+        "id": "vweo_requiem1",
+        "brand": "Annis",
+        "name": "Requiem",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team, grmpls"
+      },
+      {
+        "id": "vweo_zr3501",
+        "brand": "Annis",
+        "name": "ZR-350 T/A",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team, Deadman23, The Shotty, Ryo, Artistraaw, PH Community"
+      },
+      {
+        "id": "vweo_spritzer1",
+        "brand": "Benefactor",
+        "name": "Spritzer DTM",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team, OtherSideGuy, Cranlet, NightinGery, iambennyboy, Boywond"
+      },
+      {
+        "id": "vweo_hellhound1",
+        "brand": "Bravado",
+        "name": "Gauntlet Hellhound",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team, Artistraaw"
+      },
+      {
+        "id": "vweo_youga1",
+        "brand": "Bravado",
+        "name": "Youga V12",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Jammo2k5, Bladechildx, Johnny362000"
+      },
+      {
+        "id": "vweo_boomerang1",
+        "brand": "Cheval",
+        "name": "Boomerang V8 Super Circuit",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Bob322, Vanillaworks Team, OtherSideGuy, iambennyboy, bladechildx, grmpls, Johnny362000"
+      },
+      {
+        "id": "vweo_fugitive1",
+        "brand": "Cheval",
+        "name": "Fugitive V8 Super Circuit",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Bob322, Vanillaworks Team, OtherSideGuy, grmpls"
+      },
+      {
+        "id": "vweo_picador1",
+        "brand": "Cheval",
+        "name": "Picador Loco Drag",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team"
+      },
+      {
+        "id": "vweo_lentus1",
+        "brand": "Declasse",
+        "name": "Lentus",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Dani02, Boywond"
+      },
+      {
+        "id": "vweo_sabregt1",
+        "brand": "Declasse",
+        "name": "Sabre Twin Turbo Drag",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Bob322, Carrythxd"
+      },
+      {
+        "id": "vweo_vigero1",
+        "brand": "Declasse",
+        "name": "Vigero Rumbler Street Rod",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Voit Turyv, Da7K, Johnny362000, Artistraaw, Boywond, Ambient, Dynamo, JoonasPRKL, The Shotty, TheSecretPower"
+      },
+      {
+        "id": "vweo_rapidgte1",
+        "brand": "Dewbauchee",
+        "name": "Rapid GTE",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "jammo2k5, Bladechildx, iambennyboy, Johnny362000, Da7K, Dynamo"
+      },
+      {
+        "id": "vweo_blista1",
+        "brand": "Dinka",
+        "name": "Blista Compact T/A",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team, Deadman23, The Shotty, Ryo, Artistraaw, PH Community"
+      },
+      {
+        "id": "vweo_flash1",
+        "brand": "Dinka",
+        "name": "Flash",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "KermanRB12, Boywond, Artistraaw, Carrythxd"
+      },
+      {
+        "id": "vweo_es5501",
+        "brand": "Emperor",
+        "name": "ES550",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team"
+      },
+      {
+        "id": "vweo_hpr1",
+        "brand": "Entara",
+        "name": "HPR-1 \"Hyperion\"",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team, Cataleast, NightinGery, Cranlet, Boywond, Will Have Had, Haralambie, iambennyboy, Smukkeunger"
+      },
+      {
+        "id": "vweo_jv901",
+        "brand": "Entara",
+        "name": "JV90",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "jammo2k5, LamboFreak, Johnny362000, iambennyboy, Bladechildx, Cranlet, NightinGery, Will Have Had"
+      },
+      {
+        "id": "vweo_dukes1",
+        "brand": "Imponte",
+        "name": "Dukes Cobra",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Algonquin Hood"
+      },
+      {
+        "id": "vweo_futo1",
+        "brand": "Karin",
+        "name": "Futo JTCC",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "KermanRB12, STANCEDBOSS, Bob322"
+      },
+      {
+        "id": "vweo_futo2",
+        "brand": "Karin",
+        "name": "Futo T/A",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team, Deadman23, The Shotty, Ryo, PH Community"
+      },
+      {
+        "id": "vweo_kuruma1",
+        "brand": "Karin",
+        "name": "Kuruma T/A Mk.I",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team, Deadman23, The Shotty, Ryo, Artistraaw, PH Community"
+      },
+      {
+        "id": "vweo_kuruma2",
+        "brand": "Karin",
+        "name": "Kuruma T/A Mk.II",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team, Deadman23, The Shotty, Ryo, Artistraaw, PH Community"
+      },
+      {
+        "id": "vweo_r70k1",
+        "brand": "Karin",
+        "name": "R70K-II",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team, SilentSoul21, Emerald, Ryo, BladechildX, Cataleast, iambennyboy"
+      },
+      {
+        "id": "vweo_sentinel1",
+        "brand": "Übermacht",
+        "name": "Sentinel Classic DTM",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team, TheSecretPower, [WAVE] Widow, [WAVE] Enclaved"
+      },
+      {
+        "id": "vweo_zion2",
+        "brand": "Übermacht",
+        "name": "Zion Classic LM",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Dani02, ThunderSmacker, ThatOneHick, TheSecretPower, Dynamo"
+      },
+      {
+        "id": "vweo_zion1",
+        "brand": "Übermacht",
+        "name": "Zion GT-C",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team, TheSecretPower, Cranlet, AbsolutelyHalal, Will Have Had, Daerius, Smukkeunger, K1LLFANTASY, bytx, ORENGBOSS, transrights, Testarossa, NightinGery, .Del"
+      },
+      {
+        "id": "vweo_fmjgte1",
+        "brand": "Vapid",
+        "name": "FMJ GTE",
+        "category": "Préparation",
+        "type": "cars",
+        "creator": "Vanillaworks Team, Cataleast, NightinGery, Will Have Had, Smukkeunger, Cranlet"
+      },
+      {
+        "id": "vwes_stockcar2",
+        "brand": "Declasse",
+        "name": "Merit Classic Stock Car",
+        "category": "Stock-car",
+        "type": "cars",
+        "creator": "Bob322, GCT, Dani02, DynamoHotRun, grmpls, 11john11"
+      },
+      {
+        "id": "vwes_stockcar3",
+        "brand": "Declasse",
+        "name": "Rancher Stock Car",
+        "category": "Stock-car",
+        "type": "cars",
+        "creator": "Bob322, DynamoHotRun, grmpls, CP, aquamenti"
+      },
+      {
+        "id": "vwes_ensenada1",
+        "brand": "Karin",
+        "name": "Ensenada",
+        "category": "Compétition",
+        "type": "cars",
+        "creator": "TheF3nt0n, ThunderSmacker, Dani02, Weeby, Bob322, Dynamo, HardR, TheSecretPower, Da7K, Boywond, Eddlm"
+      },
+      {
+        "id": "vwes_rally2",
+        "brand": "Karin",
+        "name": "Kuruma Rally",
+        "category": "Rallye",
+        "type": "cars",
+        "creator": "Bob322, DynamoHotRun, TheSecretPower, Cataleast, Johnny362000"
+      },
+      {
+        "id": "vwes_rally5",
+        "brand": "Karin",
+        "name": "Sultan Rally",
+        "category": "Rallye",
+        "type": "cars",
+        "creator": "Bob322, TheF3nt0n, DynamoHotRun, TheSecretPower, GogoDG"
+      },
+      {
+        "id": "vwes_rally6",
+        "brand": "Karin",
+        "name": "Sultan Classic Rally",
+        "category": "Rallye",
+        "type": "cars",
+        "creator": "Bob322, Johnny362000, Daerius, NightinGery"
+      },
+      {
+        "id": "vwes_rally3",
+        "brand": "Lampadati",
+        "name": "Mesos Rallye",
+        "category": "Rallye",
+        "type": "cars",
+        "creator": "Dani02, daerius, brkn, Vivitar, Cranlet, Testarossa, grmpls"
+      },
+      {
+        "id": "vwes_rally4",
+        "brand": "Lampadati",
+        "name": "Michelli GT Rally",
+        "category": "Rallye",
+        "type": "cars",
+        "creator": "Bob322"
+      },
+      {
+        "id": "vwes_stanier1",
+        "brand": "Vapid",
+        "name": "Stanier Off-Road",
+        "category": "Compétition",
+        "type": "cars",
+        "creator": "Bob322, MGgames100, DynamoHotRun, NefariousBonne, Voit Turyv"
+      },
+      {
+        "id": "vwes_stockcar1",
+        "brand": "Willard",
+        "name": "Faction Stock Car",
+        "category": "Stock-car",
+        "type": "cars",
+        "creator": "Bob322, DynamoHotRun"
+      }
+    ]
+  },
+  {
+    "pack": "IVPack",
+    "version": "1.0.280",
+    "source": "https://www.gta5-mods.com/vehicles/ivpack-gtaiv-vehicles-in-gtav",
+    "creator": "_CP_, Vanillaworks Team, Thundersmacker, RM76, TheAdmiester, Killatomate, GTA5Korn, Yard1, Lundy, CDemapp, PhilBellic, I'm Not MentaL, sparky66, Insincere",
+    "license": "À vérifier · Crédits collectifs du pack. Confirmer l’auteur du modèle, les droits et la compatibilité FiveM.",
+    "vehicles": [
+      {
+        "id": "admiral",
+        "brand": "Dundreary",
+        "name": "Admiral",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "chavos",
+        "brand": "Dinka",
+        "name": "Chavos",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "chavos2",
+        "brand": "Dinka",
+        "name": "Chavos S",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "df8",
+        "brand": "Imponte",
+        "name": "DF8-90",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "feroci",
+        "brand": "Bravado",
+        "name": "Feroci",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "fortune",
+        "brand": "Vapid",
+        "name": "Fortune",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "fxt",
+        "brand": "Albany",
+        "name": "Cavalcade FXT",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "hakumai",
+        "brand": "Dinka",
+        "name": "Hakumai",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "lokus",
+        "brand": "Emperor",
+        "name": "Lokus",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "marbelle",
+        "brand": "Willard",
+        "name": "Marbelle",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "merit",
+        "brand": "Declasse",
+        "name": "Merit",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "perennial",
+        "brand": "Dinka",
+        "name": "Perennial",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "pinnacle",
+        "brand": "Annis",
+        "name": "Pinnacle",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "pmp600",
+        "brand": "Schyster",
+        "name": "PMP 600",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "sabre",
+        "brand": "Declasse",
+        "name": "Sabre",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "solair",
+        "brand": "Willard",
+        "name": "Solair",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "supergt",
+        "brand": "Dewbauchee",
+        "name": "Super GT",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "vincent",
+        "brand": "Maibatsu",
+        "name": "Vincent",
+        "category": "Automobile",
+        "type": "cars"
+      },
+      {
+        "id": "angel",
+        "brand": "Western",
+        "name": "Angel",
+        "category": "Moto",
+        "type": "motorcycles"
+      },
+      {
+        "id": "freeway",
+        "brand": "Western",
+        "name": "Freeway",
+        "category": "Moto",
+        "type": "motorcycles"
+      },
+      {
+        "id": "hellfury",
+        "brand": "Western",
+        "name": "Hellfury",
+        "category": "Moto",
+        "type": "motorcycles"
+      },
+      {
+        "id": "nrg900",
+        "brand": "Shitzu",
+        "name": "NRG 900",
+        "category": "Moto",
+        "type": "motorcycles"
+      },
+      {
+        "id": "revenant",
+        "brand": "Western",
+        "name": "Revenant",
+        "category": "Moto",
+        "type": "motorcycles"
+      },
+      {
+        "id": "wayfarer",
+        "brand": "Western",
+        "name": "Wayfarer",
+        "category": "Moto",
+        "type": "motorcycles"
+      }
+    ]
+  }
+]

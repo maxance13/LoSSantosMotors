@@ -62,7 +62,7 @@ export const vehicle = z.object({
     .array(z.enum(["paint", "finish", "wheels", "glass"]))
     .max(4)
     .default([]),
-  creator: short,
+  creator: z.string().trim().min(1).max(300),
   version: short,
   source: z.url({ protocol: /^https$/ }).max(500),
   pack: short,
@@ -182,4 +182,15 @@ export function search(all: V[], q: Record<string, string>) {
     pages = Math.ceil(count / 24),
     page = Math.max(1, Math.trunc(+q.page) || 1);
   return { count, pages, page, items: rows.slice((page - 1) * 24, page * 24) };
+}
+export function joaat(s: string) {
+  let h = 0;
+  for (const c of s) {
+    h += c.charCodeAt(0);
+    h += h << 10;
+    h ^= h >>> 6;
+  }
+  h += h << 3;
+  h ^= h >>> 11;
+  return (h + (h << 15)) >>> 0;
 }

@@ -78,6 +78,7 @@ test("HTML public, sitemap, protections et pagination", async () => {
     "/new",
     "/offers",
     "/collections",
+    "/packs",
     "/favorites",
     "/garage",
     "/profile",
@@ -106,6 +107,52 @@ test("HTML public, sitemap, protections et pagination", async () => {
   assert.equal(paged.items.length, 24);
   assert.ok(paged.count >= 500);
   assert.equal((await send("/api/vehicles/bati901")).status, 404);
+});
+test("Packs publics, imports idempotents et brouillons protégés", async () => {
+  const { seedPacks, additions, directory } = await import("../src/packs.ts");
+  const { joaat } = await import("../src/domain.ts");
+  assert.equal(joaat("zentorno"), 2891838741);
+  assert.equal(additions.length, 205);
+  assert.equal(new Set(directory.map((v) => v.id)).size, 276);
+  const items = await rows(
+    db,
+    "SELECT v FROM vehicles WHERE v->>'pack' IN ('Vanillaworks Extended','IVPack')",
+  );
+  assert.equal(items.length, additions.length);
+  for (const { v } of items) {
+    assert.ok(!v.published && !v.verified && !v.price && !v.stock);
+    assert.deepEqual(v.stats, [null, null, null, null]);
+    assert.equal(v.hash, joaat(v.id));
+  }
+  const id = "vwe_elegy1";
+  const path = "/api/admin/vehicles/" + id;
+  const record = await (await send(path, undefined, admin)).json();
+  assert.equal(record.name, "Elegy RH5");
+  assert.equal(
+    (await send(path, { published: true }, admin, {}, "PATCH")).status,
+    422,
+  );
+  assert.equal(
+    (await send(path, { creator: "Crédit privé" }, admin, {}, "PATCH")).status,
+    200,
+  );
+  assert.equal(await db.transaction(seedPacks), 0);
+  assert.equal(
+    (await (await send(path, undefined, admin)).json()).creator,
+    "Crédit privé",
+  );
+  const page = await (await send("/packs?q=" + id)).text();
+  assert.match(page, /Annis Elegy RH5/);
+  assert.doesNotMatch(page, /Crédit privé/);
+  assert.match(await (await send("/sitemap.xml")).text(), /\/packs<\/loc>/);
+  assert.equal((await send("/packs?page=13")).status, 404);
+  for (const prefix of ["/showroom/", "/configure/", "/api/vehicles/"])
+    assert.equal((await send(prefix + id)).status, 404);
+  assert.equal(
+    (await send("/api/orders", { ...b, id, request: randomUUID() }, alice))
+      .status,
+    404,
+  );
 });
 test("RBAC et contrôle d’origine", async () => {
   assert.equal((await send("/api/admin/vehicles/zentorno")).status, 401);

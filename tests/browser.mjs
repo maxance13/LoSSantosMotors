@@ -47,6 +47,16 @@ try {
   await p.click('[aria-label="Favoris"]');
   await p.waitForSelector(".card[data-id=zentorno]");
   await p.goto(base + "/catalogue");
+  await p.click('.tabs a[href="/packs"]');
+  await p.click('.tabs a[href*="IVPack"]');
+  await p.selectOption(".packSearch select", "motorcycles");
+  await p.fill(".packSearch [name=q]", "nrg900");
+  await p.click(".packSearch button");
+  await p.waitForSelector(".packList article:only-child");
+  assert.match(await p.innerText(".packList h2"), /NRG 900/);
+  await p.click(".packList summary");
+  assert.match(await p.innerText(".packList details p"), /_CP_/);
+  await p.goto(base + "/catalogue");
   await p.fill("#filters [name=q]", "zentorno");
   await p.waitForSelector("#results .card:only-child");
   await p.click("[data-compare=zentorno]");
@@ -78,6 +88,9 @@ try {
   await p.waitForSelector(".split h3");
   await db.query("update users set role='Admin' where login='pilote'");
   await p.goto(base + "/admin?tab=Inventaire");
+  await p.selectOption("#packFilter", "IVPack");
+  assert.equal(await p.locator("#inventory option").count(), 24);
+  await p.selectOption("#packFilter", "GTA V");
   await p.click("#edit");
   await p.waitForSelector("#editor [name=price]");
   await p.fill("#editor [name=stock]", "10");
@@ -89,6 +102,7 @@ try {
     for (const url of [
       "/",
       "/catalogue",
+      "/packs",
       "/showroom/zentorno",
       "/configure/zentorno",
       "/orders",

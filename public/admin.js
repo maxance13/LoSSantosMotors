@@ -129,6 +129,17 @@ export function setup(api, toast) {
       setTimeout(() => location.reload(), 600);
     };
   }
+  const inventoryOptions = Array.from(inv.options);
+  $("#packFilter").onchange = (e) => {
+    const pack = e.target.value;
+    inv.replaceChildren(
+      ...inventoryOptions.filter(
+        (option) => !pack || option.dataset.pack === pack,
+      ),
+    );
+    inv.selectedIndex = 0;
+    editor.hidden = true;
+  };
   inv.onchange = () => (editor.hidden = true);
   $("#edit").onclick = () => edit(false, false);
   if (!manager) {

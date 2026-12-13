@@ -1,3 +1,4 @@
+import { directory } from "./packs.ts";
 import * as icons from "lucide";
 import fs from "node:fs";
 import {
@@ -83,12 +84,13 @@ function header(path: string, user?: User) {
           url === "/" + active ||
           (cat &&
             (Object.hasOwn(types, active) ||
-              ["showroom", "configure"].includes(active)));
+              ["showroom", "configure", "packs"].includes(active)));
       return `<div class="navitem ${current ? "current" : ""}"><a href="${url}">${label}</a>${
         cat
           ? `<button id="open-cat" aria-label="Catégories" aria-expanded="false">${icon("ChevronDown")}</button><div class="drop" hidden>${Object.entries(
               {
                 ...types,
+                packs: "Packs moddés",
                 new: "Nouveautés",
                 offers: "Promotions",
                 compare: "Comparateur",
@@ -161,6 +163,7 @@ async function home() {
  ${section("Nouveautés", "/new", "Tout voir", grid(search(list, { sort: "new" }).items.slice(0, 4)))}
  ${popular.length ? section("Favoris des joueurs", "/favorites", "Mes favoris", grid(popular)) : ""}
  ${section("Collections", "/collections", "Toutes les collections", groups(3))}
+ ${section("Packs moddés", "/packs", "Toutes les références", packNames.map((name) => `<a class="chip" href="/packs?pack=${encodeURIComponent(name)}">${esc(name)} · ${directory.filter((v) => v.pack === name).length}</a>`).join(""))}
  ${section("Offres du moment", "/offers", "Toutes les offres", grid(list.filter((v) => v.discount).slice(0, 4)))}
  ${section(
    "Constructeurs",
@@ -231,6 +234,61 @@ export function results(r: ReturnType<typeof search>, q: Q) {
     `<div class="pager">${r.page > 1 ? `<a rel="prev" href="${link(r.page - 1)}">← Précédent</a>` : ""}${r.pages > 1 ? r.page + " / " + r.pages : ""}${r.page < r.pages ? `<a rel="next" href="${link(r.page + 1)}">Suivant →</a>` : ""}</div>`
   );
 }
+const packNames = [...new Set(directory.map((v) => v.pack))];
+function packDirectory(q: Q) {
+  const term = (q.q || "").trim().slice(0, 100);
+  const pack = packNames.includes(q.pack) ? q.pack : "";
+  const type = ["cars", "motorcycles"].includes(q.type) ? q.type : "";
+  const words = slug(term).split("-").filter(Boolean);
+  const matches = directory.filter((v) => {
+    if ((pack && v.pack !== pack) || (type && v.type !== type)) return false;
+    const text = slug([v.brand, v.name, v.id, v.pack, v.creator].join(" "));
+    return words.every((w) => text.includes(w));
+  });
+  const page = Number(q.page || 1),
+    pages = Math.max(1, Math.ceil(matches.length / 24));
+  if (!Number.isInteger(page) || page < 1 || page > pages) return "";
+  const link = (p: number, name = pack) => {
+    const params = new URLSearchParams();
+    if (term) params.set("q", term);
+    if (name) params.set("pack", name);
+    if (type) params.set("type", type);
+    if (p > 1) params.set("page", String(p));
+    return "/packs" + (params.size ? "?" + esc(params.toString()) : "");
+  };
+  const visible = new Set(
+    list.filter((v) => v.origin === "Moddé" && v.verified).map((v) => v.id),
+  );
+  return `<div class="packIntro"><div class="eyebrow">${stripes} GTA V · FiveM</div><h1>Packs de véhicules moddés</h1>
+ <p>${directory.length} références issues de ${packNames.length} packs. La réservation s’ouvre après validation des droits et essais sur le serveur FiveM.</p></div>
+ <div class="bar tabs">${["", ...packNames].map((name) => `<a class="chip ${pack === name ? "active" : ""}" ${pack === name ? 'aria-current="true"' : ""} href="${link(1, name)}">${esc(name || "Tous les packs")} · ${name ? directory.filter((v) => v.pack === name).length : directory.length}</a>`).join("")}</div>
+ <form class="bar packSearch" action="/packs">
+ ${pack ? `<input type="hidden" name="pack" value="${esc(pack)}">` : ""}
+ <input name="q" maxlength="100" type="search" aria-label="Rechercher dans les packs" placeholder="Nom, marque, auteur ou spawn code…" value="${esc(term)}">
+ <select name="type" aria-label="Type de véhicule"><option value="">Tous les types</option>${["cars", "motorcycles"].map((k) => `<option value="${k}" ${k === type ? "selected" : ""}>${types[k as keyof typeof types]}</option>`).join("")}</select>
+ <button class="primary">${icon("Search")} Rechercher</button>
+ ${term || type || pack ? '<a class="secondary" href="/packs">Réinitialiser</a>' : ""}</form>
+ <div class="bar"><strong>${matches.length} référence${matches.length === 1 ? "" : "s"}</strong><span class="spacer"></span><a class="source" href="/catalogue">Voir le catalogue ${arrow()}</a></div>
+ ${
+   matches.length
+     ? `<div class="packList">${matches
+         .slice(24 * (page - 1), 24 * page)
+         .map(
+           (
+             v,
+           ) => `<article><div><small>${esc(v.pack)} · ${v.type === "motorcycles" ? "Moto" : "Voiture"}</small>
+ <h2>${esc(v.brand + " " + v.name)}</h2></div>
+ <code title="Spawn code">${esc(v.id)}</code>
+ <details><summary>${v.pack === "IVPack" ? "Crédits du pack" : "Crédits"}</summary><p>${esc(v.creator)}</p></details>
+ ${visible.has(v.id) ? `<a class="source" href="/showroom/${v.id}">Showroom ${arrow()}</a>` : `<a class="source" href="${esc(v.source)}" rel="noopener noreferrer" target="_blank">Source ${icon("ArrowUpRight")}</a>`}
+ </article>`,
+         )
+         .join("")}</div>`
+     : '<p class="empty">Aucun modèle trouvé. Essayez un autre nom ou retirez un filtre.</p>'
+ }
+ <div class="pager">${page > 1 ? `<a rel="prev" href="${link(page - 1)}">← Précédent</a>` : ""}${pages > 1 ? page + " / " + pages : ""}${page < pages ? `<a rel="next" href="${link(page + 1)}">Suivant →</a>` : ""}</div>`;
+}
+
 function catalogue(q: Q, path: string) {
   const r = search(list, q);
   const filter = (key: keyof V, label: string) =>
@@ -256,7 +314,7 @@ function catalogue(q: Q, path: string) {
    )
    .join(
      "",
-   )}<span class="spacer"></span><span id="count" aria-live="polite">${r.count} modèles</span>${[
+   )}<a class="chip" href="/packs">Packs moddés ↗</a><span class="spacer"></span><span id="count" aria-live="polite">${r.count} modèles</span>${[
    ["LayoutGrid", "Grille"],
    ["List", "Liste"],
    ["GalleryHorizontal", "Collection"],
@@ -432,6 +490,7 @@ export async function render(
     offers: "Promotions",
     brands: "Constructeurs",
     collections: "Collections",
+    packs: "Packs de véhicules moddés GTA V et FiveM",
     compare: "Comparateur",
     favorites: "Favoris",
     garage: "Mon garage",
@@ -469,6 +528,7 @@ export async function render(
       "offers",
       "brands",
       "collections",
+      "packs",
       ...Object.keys(types),
       "showroom",
     ].includes(key) && Object.keys(q).every((k) => k === "page");
@@ -577,6 +637,24 @@ export async function render(
           )
           .join("") +
         "</div>";
+    if (key === "packs") {
+      heading = false;
+      desc =
+        "Recherchez les voitures et motos de Vanillaworks Extended, IVPack et SpiritsCreations par nom, créateur ou spawn code et consultez les sources des packs.";
+      content = packDirectory(q);
+      if (Number(q.page) > 1 && content) {
+        canonical += "?page=" + Number(q.page);
+        title += " · Page " + Number(q.page);
+      }
+      schema = {
+        "@type": "CollectionPage",
+        name: title,
+        url: canonical,
+        inLanguage: "fr-FR",
+        description: desc,
+      };
+      if (!content) heading = true;
+    }
     if (key === "collections") content = groups();
     if (["favorites", "compare"].includes(key)) {
       const fav = key === "favorites",
@@ -607,6 +685,6 @@ export async function render(
       title +
         " de Los Santos Motors, concession virtuelle de véhicules pour GTA V RP et FiveM. Découvrez nos modèles et préparez votre prochaine visite.",
   );
-  const html = `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${pageTitle}</title><meta name="description" content="${description}"><meta name="robots" content="${(preview && process.env.INDEX_CATALOG !== "true") || !indexable ? "noindex,nofollow" : "index,follow,max-image-preview:large"}"><link rel="canonical" href="${esc(canonical)}"><meta property="og:locale" content="fr_FR"><meta property="og:type" content="website"><meta property="og:url" content="${esc(canonical)}"><meta property="og:title" content="${pageTitle}"><meta property="og:description" content="${description}"><meta property="og:image" content="${esc(base + photo)}"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#08090d"><link rel="icon" href="/mark.svg"><link rel="preload" href="/space.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/style.css"><script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", ...schema }).replaceAll("<", "\\u003c")}</script><script type="module" src="/client.js"></script></head><body data-user="${u?.id ?? ""}" data-likes="${esc(faves.join(","))}"><a href="#main" class="sr skip">Aller au contenu</a>${header(path, u)}<main id="main" class="${path === "/" ? "home" : "inner"}">${heading ? `<h1>${stripes}${esc(title)}</h1>` : ""}${content}</main><footer>${logo}<div><a href="/appointments">Rendez-vous</a><a href="/orders">Commandes</a><a href="/compare">Comparateur</a><button id="reduce">Animations</button></div><small>Concession virtuelle indépendante · GTA V RP / FiveM · Paiements en jeu uniquement. ${preview ? "Démo · Prix, options et stocks indicatifs." : ""} Illustrations éditoriales et aperçus FiveM. Données GTA V © Rockstar Games, via DurtyFree.</small></footer><div hidden role="status" id="toast"></div><button hidden id="exitPhoto">Fermer ×</button></body></html>`;
+  const html = `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${pageTitle}</title><meta name="description" content="${description}"><meta name="robots" content="${(preview && process.env.INDEX_CATALOG !== "true") || !indexable ? "noindex,nofollow" : "index,follow,max-image-preview:large"}"><link rel="canonical" href="${esc(canonical)}"><meta property="og:locale" content="fr_FR"><meta property="og:type" content="website"><meta property="og:url" content="${esc(canonical)}"><meta property="og:title" content="${pageTitle}"><meta property="og:description" content="${description}"><meta property="og:image" content="${esc(base + photo)}"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#08090d"><link rel="icon" href="/mark.svg"><link rel="preload" href="/space.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/style.css?v=2"><script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", ...schema }).replaceAll("<", "\\u003c")}</script><script type="module" src="/client.js?v=2"></script></head><body data-user="${u?.id ?? ""}" data-likes="${esc(faves.join(","))}"><a href="#main" class="sr skip">Aller au contenu</a>${header(path, u)}<main id="main" class="${path === "/" ? "home" : "inner"}">${heading ? `<h1>${stripes}${esc(title)}</h1>` : ""}${content}</main><footer>${logo}<div><a href="/appointments">Rendez-vous</a><a href="/orders">Commandes</a><a href="/compare">Comparateur</a><button id="reduce">Animations</button></div><small>Concession virtuelle indépendante · GTA V RP / FiveM · Paiements en jeu uniquement. ${preview ? "Démo · Prix, options et stocks indicatifs." : ""} Illustrations éditoriales et aperçus FiveM. Données GTA V © Rockstar Games, via DurtyFree.</small></footer><div hidden role="status" id="toast"></div><button hidden id="exitPhoto">Fermer ×</button></body></html>`;
   return { html, status };
 }
