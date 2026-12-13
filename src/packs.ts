@@ -23,8 +23,9 @@ const model = vehicle
     type: true,
     category: true,
     creator: true,
+    source: true,
   })
-  .partial({ creator: true });
+  .partial({ creator: true, source: true });
 const manifest = metadata
   .extend({ vehicles: model.array() })
   .array()
@@ -56,6 +57,8 @@ export const directory = [
   creator,
   source,
 }));
+
+export const packNames = [...new Set(directory.map((v) => v.pack))];
 
 export async function seedPacks(t: Transaction) {
   const { rows } = await t.query("SELECT id,v->>'hash' AS hash FROM vehicles");

@@ -1,5 +1,742 @@
 [
   {
+    "pack": "Gabz",
+    "version": "À vérifier sur la ressource FiveM",
+    "source": "https://fivem.gabzv.com/category/subscription-2",
+    "creator": "Gabz",
+    "license": "À vérifier · Confirmer les droits sur la ressource individuelle ou via l’abonnement Gabz et sa compatibilité sur le serveur. Aucune redistribution.",
+    "vehicles": [
+      {
+        "id": "gbzeta",
+        "brand": "Lampadati",
+        "name": "Zeta",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7869635"
+      },
+      {
+        "id": "gbascanelli",
+        "brand": "Lampadati",
+        "name": "Ascanelli",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7869624"
+      },
+      {
+        "id": "gbcometst2",
+        "brand": "Pfister",
+        "name": "Comet ST2",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7869625"
+      },
+      {
+        "id": "gbfenrir",
+        "brand": "Överflöd",
+        "name": "Fenrir",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7869626"
+      },
+      {
+        "id": "gbg46",
+        "brand": "Progen",
+        "name": "G-46",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7869627"
+      },
+      {
+        "id": "gbhakumairr",
+        "brand": "Dinka",
+        "name": "Hakumai RR",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7869628"
+      },
+      {
+        "id": "gbmarinara",
+        "brand": "Grotti",
+        "name": "Marinara",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7869629"
+      },
+      {
+        "id": "gbmarinarab",
+        "brand": "Grotti",
+        "name": "Marinara Barchetta",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7869629"
+      },
+      {
+        "id": "gbmorpheus",
+        "brand": "Übermacht",
+        "name": "Morpheus",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7869632"
+      },
+      {
+        "id": "gbpatriotev",
+        "brand": "Mammoth",
+        "name": "Patriot EV",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7869633"
+      },
+      {
+        "id": "gbtomahawk",
+        "brand": "Albany",
+        "name": "Tomahawk V-STR",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7869634"
+      },
+      {
+        "id": "gbzr350",
+        "brand": "Annis",
+        "name": "ZR350",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7570329"
+      },
+      {
+        "id": "gbbuffalohf",
+        "brand": "Bravado",
+        "name": "Buffalo HF",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7570360"
+      },
+      {
+        "id": "gbnexus",
+        "brand": "Dinka",
+        "name": "Nexus",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7570345"
+      },
+      {
+        "id": "gbtokage",
+        "brand": "Dinka",
+        "name": "Tokage USDM",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7570244"
+      },
+      {
+        "id": "gbtokage2",
+        "brand": "Dinka",
+        "name": "Tokage JDM",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7570244"
+      },
+      {
+        "id": "gbnobile",
+        "brand": "Grotti",
+        "name": "Nobile",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7570271"
+      },
+      {
+        "id": "gbzero",
+        "brand": "Grotti",
+        "name": "Zero",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7570266"
+      },
+      {
+        "id": "gbdice",
+        "brand": "Karin",
+        "name": "Dice",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7570226"
+      },
+      {
+        "id": "gbkisairs",
+        "brand": "Karin",
+        "name": "Kisai RS",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7570395"
+      },
+      {
+        "id": "gbshogun",
+        "brand": "Karin",
+        "name": "Shogun",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7570144"
+      },
+      {
+        "id": "gblaner4fh",
+        "brand": "Obey",
+        "name": "Laner 4FH",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7570254"
+      },
+      {
+        "id": "gbtoreroxpr1",
+        "brand": "Pegassi",
+        "name": "Torero XPR-1",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7570397"
+      },
+      {
+        "id": "gbmeteor",
+        "brand": "Pfister",
+        "name": "Meteor",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7570382"
+      },
+      {
+        "id": "gbemerus",
+        "brand": "Progen",
+        "name": "Emerus",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7570338"
+      },
+      {
+        "id": "gbcaracaragsx",
+        "brand": "Vapid",
+        "name": "Caracara GSX",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7570317"
+      },
+      {
+        "id": "gbdomle",
+        "brand": "Vapid",
+        "name": "Dominator LE",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7570303"
+      },
+      {
+        "id": "gbelegyrh2",
+        "brand": "Annis",
+        "name": "Elegy RH-2",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7170296"
+      },
+      {
+        "id": "gbmochi",
+        "brand": "Annis",
+        "name": "Mochi",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7173751"
+      },
+      {
+        "id": "gbromulus",
+        "brand": "Annis",
+        "name": "Romulus",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7170311"
+      },
+      {
+        "id": "gbrumina",
+        "brand": "Annis",
+        "name": "Rumina",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7170314"
+      },
+      {
+        "id": "gbharmann",
+        "brand": "Benefactor",
+        "name": "Harmann",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6768518"
+      },
+      {
+        "id": "gbschrauber",
+        "brand": "Benefactor",
+        "name": "Schrauber",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6500341"
+      },
+      {
+        "id": "gbschwartzers",
+        "brand": "Benefactor",
+        "name": "Schwartzer S",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6108380"
+      },
+      {
+        "id": "gbzeitgeist",
+        "brand": "Benefactor-Progen",
+        "name": "Zeitgeist",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7170319"
+      },
+      {
+        "id": "gbclubxr",
+        "brand": "BF",
+        "name": "Club XR",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6108363"
+      },
+      {
+        "id": "gbechelon",
+        "brand": "BF",
+        "name": "Echelon",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7170321"
+      },
+      {
+        "id": "gbesurfer",
+        "brand": "BF",
+        "name": "e-Surfer",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7173753"
+      },
+      {
+        "id": "gberotiq",
+        "brand": "Bollokan",
+        "name": "e-Rotiq",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7170322"
+      },
+      {
+        "id": "gbirisz",
+        "brand": "Bollokan",
+        "name": "Iris Z",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6768776"
+      },
+      {
+        "id": "gbgresleystx",
+        "brand": "Bravado",
+        "name": "Gresley STX",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6768796"
+      },
+      {
+        "id": "gbhurricane",
+        "brand": "Brute",
+        "name": "Hurricane",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7170323"
+      },
+      {
+        "id": "gbvivant",
+        "brand": "Bordeaux",
+        "name": "Vivant",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6500361"
+      },
+      {
+        "id": "gbbanshees",
+        "brand": "Bravado",
+        "name": "Banshee S",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6500181"
+      },
+      {
+        "id": "gbbisonhf",
+        "brand": "Bravado",
+        "name": "Bison HF",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6108282"
+      },
+      {
+        "id": "gbbisonstx",
+        "brand": "Bravado",
+        "name": "Bison STX",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6500200"
+      },
+      {
+        "id": "gbesperta",
+        "brand": "Bravado",
+        "name": "Esperta",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6500332"
+      },
+      {
+        "id": "gbeon",
+        "brand": "Coil",
+        "name": "Eon",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6108368"
+      },
+      {
+        "id": "gblod4",
+        "brand": "Coil",
+        "name": "LOD-4",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6500335"
+      },
+      {
+        "id": "gbimpaler",
+        "brand": "Declasse",
+        "name": "Impaler",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6768472"
+      },
+      {
+        "id": "gbimpalerdlx",
+        "brand": "Declasse",
+        "name": "Impaler Deluxe",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7173756"
+      },
+      {
+        "id": "gbtahomagt",
+        "brand": "Declasse",
+        "name": "Tahoma GT",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6108389"
+      },
+      {
+        "id": "gbvigerorat",
+        "brand": "Declasse",
+        "name": "Vigero Rattler",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7173755"
+      },
+      {
+        "id": "gbsolace",
+        "brand": "Dewbauchee",
+        "name": "Solace",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6196068"
+      },
+      {
+        "id": "gbnexusrr",
+        "brand": "Dinka",
+        "name": "Nexus RR",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6768522"
+      },
+      {
+        "id": "gbadmiral",
+        "brand": "Dundreary",
+        "name": "Admiral",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6768804"
+      },
+      {
+        "id": "gbhades",
+        "brand": "Dundreary",
+        "name": "Hades",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6768788"
+      },
+      {
+        "id": "gbronin",
+        "brand": "Emperor",
+        "name": "Ronin",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6768843"
+      },
+      {
+        "id": "gbsapphire",
+        "brand": "Enus",
+        "name": "Sapphire",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6196067"
+      },
+      {
+        "id": "gbbriosof",
+        "brand": "Grotti",
+        "name": "Brioso Fulmine",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6500370"
+      },
+      {
+        "id": "gbcheetahs",
+        "brand": "Grotti",
+        "name": "Cheetah S",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7173757"
+      },
+      {
+        "id": "gbmilano",
+        "brand": "Grotti",
+        "name": "Milano",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6768811"
+      },
+      {
+        "id": "gbmugello",
+        "brand": "Grotti",
+        "name": "Mugello",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7173758"
+      },
+      {
+        "id": "gbturismogt",
+        "brand": "Grotti",
+        "name": "Turismo 300GT",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6196077"
+      },
+      {
+        "id": "gbmogulrs",
+        "brand": "Karin",
+        "name": "Mogul RS",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6108371"
+      },
+      {
+        "id": "gbmojave",
+        "brand": "Karin",
+        "name": "Mojave",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6768816"
+      },
+      {
+        "id": "gbsultanrsx",
+        "brand": "Karin",
+        "name": "Sultan RSx",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6108387"
+      },
+      {
+        "id": "gbkomodagt",
+        "brand": "Lampadati",
+        "name": "Komoda GT",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6196064"
+      },
+      {
+        "id": "gbarcherpro2",
+        "brand": "Maibatsu",
+        "name": "Archer Pro II",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7173766"
+      },
+      {
+        "id": "gbsidewinder",
+        "brand": "Maxwell",
+        "name": "Sidewinder",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6768507"
+      },
+      {
+        "id": "gbargento2f",
+        "brand": "Obey",
+        "name": "Argento 2F",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7170317"
+      },
+      {
+        "id": "gbargento7f",
+        "brand": "Obey",
+        "name": "Argento 7F",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6500196"
+      },
+      {
+        "id": "gbprospero",
+        "brand": "Pegassi",
+        "name": "Prospero",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6500338"
+      },
+      {
+        "id": "gb811s2",
+        "brand": "Pfister",
+        "name": "811 S2",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6500166"
+      },
+      {
+        "id": "gbcometcl",
+        "brand": "Pfister",
+        "name": "Comet Classic",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6196061"
+      },
+      {
+        "id": "gbcomets1t",
+        "brand": "Pfister",
+        "name": "Comet S1 Turbo",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6500322"
+      },
+      {
+        "id": "gbcomets2r",
+        "brand": "Pfister",
+        "name": "Comet S2R",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6500324"
+      },
+      {
+        "id": "gbcomets2rc",
+        "brand": "Pfister",
+        "name": "Comet S2R Cabrio",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6500327"
+      },
+      {
+        "id": "gbemerussb1",
+        "brand": "Progen",
+        "name": "Emerus SB1",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6768501"
+      },
+      {
+        "id": "gbtr3s",
+        "brand": "Progen",
+        "name": "TR3S",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6196065"
+      },
+      {
+        "id": "gbraidillon",
+        "brand": "Toundra",
+        "name": "Raidillon",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6768496"
+      },
+      {
+        "id": "gbcyphergts",
+        "brand": "Übermacht",
+        "name": "Cypher GTS",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7173754"
+      },
+      {
+        "id": "gbsentinelgts",
+        "brand": "Übermacht",
+        "name": "Sentinel GTS",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6500345"
+      },
+      {
+        "id": "gbdominatorgsx",
+        "brand": "Vapid",
+        "name": "Dominator GSX",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6108367"
+      },
+      {
+        "id": "gbretinueloz",
+        "brand": "Vapid",
+        "name": "Retinue Lozspeed",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7170325"
+      },
+      {
+        "id": "gbscoutgsx",
+        "brand": "Vapid",
+        "name": "Scout GSX",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7170326"
+      },
+      {
+        "id": "gbstanierle",
+        "brand": "Vapid",
+        "name": "Stanier LE",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6500353"
+      },
+      {
+        "id": "gbstarlight",
+        "brand": "Vulcar",
+        "name": "Starlight",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6108384"
+      },
+      {
+        "id": "gbsteedvan",
+        "brand": "Vapid",
+        "name": "Steed",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7170327"
+      },
+      {
+        "id": "gbhedra",
+        "brand": "Vulcar",
+        "name": "Hedra",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/7170328"
+      },
+      {
+        "id": "gbissimetro",
+        "brand": "Weeny",
+        "name": "Issi Metro",
+        "category": "Automobile",
+        "type": "cars",
+        "source": "https://fivem.gabzv.com/package/6768767"
+      }
+    ]
+  },
+  {
     "pack": "Vanillaworks Extended",
     "version": "2.5",
     "source": "https://www.gta5-mods.com/vehicles/vanillaworks-extended-pack-add-on-oiv-tuning-liveries-vanillaworks-and-other-modders",

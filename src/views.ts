@@ -1,4 +1,4 @@
-import { directory } from "./packs.ts";
+import { directory, packNames } from "./packs.ts";
 import * as icons from "lucide";
 import fs from "node:fs";
 import {
@@ -234,7 +234,6 @@ export function results(r: ReturnType<typeof search>, q: Q) {
     `<div class="pager">${r.page > 1 ? `<a rel="prev" href="${link(r.page - 1)}">← Précédent</a>` : ""}${r.pages > 1 ? r.page + " / " + r.pages : ""}${r.page < r.pages ? `<a rel="next" href="${link(r.page + 1)}">Suivant →</a>` : ""}</div>`
   );
 }
-const packNames = [...new Set(directory.map((v) => v.pack))];
 function packDirectory(q: Q) {
   const term = (q.q || "").trim().slice(0, 100);
   const pack = packNames.includes(q.pack) ? q.pack : "";
@@ -259,8 +258,8 @@ function packDirectory(q: Q) {
   const visible = new Set(
     list.filter((v) => v.origin === "Moddé" && v.verified).map((v) => v.id),
   );
-  return `<div class="packIntro"><div class="eyebrow">${stripes} GTA V · FiveM</div><h1>Packs de véhicules moddés</h1>
- <p>${directory.length} références issues de ${packNames.length} packs. La réservation s’ouvre après validation des droits et essais sur le serveur FiveM.</p></div>
+  return `<div class="packIntro"><div class="eyebrow">${stripes} GTA V · FiveM</div><h1>${pack ? "Véhicules " + esc(pack) : "Packs de véhicules moddés"}</h1>
+ <p>${pack ? `${directory.filter((v) => v.pack === pack).length} références du pack ${esc(pack)}.` : `${directory.length} références issues de ${packNames.length} packs.`} La réservation s’ouvre après validation des droits et essais sur le serveur FiveM.</p></div>
  <div class="bar tabs">${["", ...packNames].map((name) => `<a class="chip ${pack === name ? "active" : ""}" ${pack === name ? 'aria-current="true"' : ""} href="${link(1, name)}">${esc(name || "Tous les packs")} · ${name ? directory.filter((v) => v.pack === name).length : directory.length}</a>`).join("")}</div>
  <form class="bar packSearch" action="/packs">
  ${pack ? `<input type="hidden" name="pack" value="${esc(pack)}">` : ""}
@@ -280,7 +279,7 @@ function packDirectory(q: Q) {
  <h2>${esc(v.brand + " " + v.name)}</h2></div>
  <code title="Spawn code">${esc(v.id)}</code>
  <details><summary>${v.pack === "IVPack" ? "Crédits du pack" : "Crédits"}</summary><p>${esc(v.creator)}</p></details>
- ${visible.has(v.id) ? `<a class="source" href="/showroom/${v.id}">Showroom ${arrow()}</a>` : `<a class="source" href="${esc(v.source)}" rel="noopener noreferrer" target="_blank">Source ${icon("ArrowUpRight")}</a>`}
+ ${visible.has(v.id) ? `<a class="source" href="/showroom/${v.id}">Showroom ${arrow()}</a>` : `<a class="source" href="${esc(v.source)}" rel="noopener noreferrer" target="_blank">${v.pack === "Gabz" ? "Fiche Gabz" : "Source"} ${icon("ArrowUpRight")}</a>`}
  </article>`,
          )
          .join("")}</div>`
@@ -640,10 +639,18 @@ export async function render(
     if (key === "packs") {
       heading = false;
       desc =
-        "Recherchez les voitures et motos de Vanillaworks Extended, IVPack et SpiritsCreations par nom, créateur ou spawn code et consultez les sources des packs.";
+        "Recherchez les voitures et motos de Gabz, Vanillaworks Extended, IVPack et SpiritsCreations par nom, créateur ou spawn code et consultez les sources des packs.";
+      if (packNames.includes(q.pack)) {
+        const size = directory.filter((v) => v.pack === q.pack).length;
+        title = "Véhicules " + q.pack + " pour GTA V et FiveM";
+        desc = `Retrouvez les ${size} références ${q.pack} sélectionnées par Los Santos Motors, leurs spawn codes FiveM, les crédits et les liens vers les créateurs.`;
+        canonical += "?pack=" + encodeURIComponent(q.pack);
+        indexable = Object.keys(q).every((k) => k === "page" || k === "pack");
+      }
       content = packDirectory(q);
       if (Number(q.page) > 1 && content) {
-        canonical += "?page=" + Number(q.page);
+        canonical +=
+          (canonical.includes("?") ? "&" : "?") + "page=" + Number(q.page);
         title += " · Page " + Number(q.page);
       }
       schema = {

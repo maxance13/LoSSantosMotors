@@ -43,6 +43,7 @@ import {
   type User,
 } from "./db.ts";
 import { reserve, advance } from "./sales.ts";
+import { packNames } from "./packs.ts";
 import { ingest } from "./import.ts";
 import { render, results, assets } from "./views.ts";
 const app = express(),
@@ -180,6 +181,7 @@ const paths = () => [
   "/new",
   "/collections",
   "/packs",
+  ...packNames.map((name) => "/packs?pack=" + encodeURIComponent(name)),
   ...new Set(list.map((v) => "/brands/" + slug(v.brand))),
   ...list.map((v) => "/showroom/" + v.id),
 ];

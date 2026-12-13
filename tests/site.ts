@@ -112,11 +112,11 @@ test("Packs publics, imports idempotents et brouillons protégés", async () => 
   const { seedPacks, additions, directory } = await import("../src/packs.ts");
   const { joaat } = await import("../src/domain.ts");
   assert.equal(joaat("zentorno"), 2891838741);
-  assert.equal(additions.length, 205);
-  assert.equal(new Set(directory.map((v) => v.id)).size, 276);
+  assert.equal(additions.length, 296);
+  assert.equal(new Set(directory.map((v) => v.id)).size, 367);
   const items = await rows(
     db,
-    "SELECT v FROM vehicles WHERE v->>'pack' IN ('Vanillaworks Extended','IVPack')",
+    "SELECT v FROM vehicles WHERE v->>'pack' IN ('Gabz','Vanillaworks Extended','IVPack')",
   );
   assert.equal(items.length, additions.length);
   for (const { v } of items) {
@@ -124,6 +124,22 @@ test("Packs publics, imports idempotents et brouillons protégés", async () => 
     assert.deepEqual(v.stats, [null, null, null, null]);
     assert.equal(v.hash, joaat(v.id));
   }
+  const gabz = directory.filter((v) => v.pack === "Gabz");
+  assert.equal(gabz.length, 91);
+  assert.equal(new Set(gabz.map((v) => v.source)).size, 89);
+  assert.ok(
+    gabz.every(
+      (v) =>
+        v.source.startsWith("https://fivem.gabzv.com/package/") &&
+        v.id.startsWith("gb"),
+    ),
+  );
+  const duo = await (await send("/packs?pack=Gabz&q=marinara")).text();
+  assert.match(duo, /gbmarinara</);
+  assert.match(duo, /gbmarinarab</);
+  assert.match(duo, /fivem.gabzv.com\/package\/7869629/);
+  assert.match(duo, /rel="canonical" href="[^"]+\/packs\?pack=Gabz"/);
+  assert.equal((await send("/api/vehicles/gbzeta")).status, 404);
   const id = "vwe_elegy1";
   const path = "/api/admin/vehicles/" + id;
   const record = await (await send(path, undefined, admin)).json();
@@ -145,7 +161,7 @@ test("Packs publics, imports idempotents et brouillons protégés", async () => 
   assert.match(page, /Annis Elegy RH5/);
   assert.doesNotMatch(page, /Crédit privé/);
   assert.match(await (await send("/sitemap.xml")).text(), /\/packs<\/loc>/);
-  assert.equal((await send("/packs?page=13")).status, 404);
+  assert.equal((await send("/packs?page=17")).status, 404);
   for (const prefix of ["/showroom/", "/configure/", "/api/vehicles/"])
     assert.equal((await send(prefix + id)).status, 404);
   assert.equal(
