@@ -1,0 +1,10 @@
+node_modules/
+.runtime/
+.env*
+public/img/
+public/engine.js
+*.log
+data/candidat.json
+public/models/
+public/frames/
+docs/PRD.md
